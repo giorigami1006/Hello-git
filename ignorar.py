@@ -1,1 +1,0 @@
-print ("This file is ignored by git because it is listed in the .gitignore file.")
