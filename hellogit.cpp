@@ -2,6 +2,6 @@
 using namespace std;
 int main()
 {
-    cout<<"New Hello, World! with changes";
+    cout<<"New Hello, World!";
     return 0;
 }
